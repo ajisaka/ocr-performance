@@ -1,0 +1,1 @@
+{"result":{"content_text":"OCRテキストを抽出できません。画像の解像度が低いため正確な文字を認識できませんでした。高解像度の画像を提供してください。","time":23.290663858992048,"input_tokens":2339,"output_tokens":2372,"price":0.00106575},"source":{"path":"samples/speckle/neko-gaku.jpg","md5":"9fb7e2dfd27fa7223753d95ffa415bc2"}}
